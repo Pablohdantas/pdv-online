@@ -1,0 +1,55 @@
+# ============================
+# GENÉRICOS (Valem para tudo)
+# ============================
+.DS_Store
+Thumbs.db
+*.swp
+.env
+.env*
+!.env.example
+
+# ============================
+# FRONT-END (React / Node)
+# ============================
+node_modules/
+dist/
+dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ============================
+# BACK-END (Rails API)
+# ============================
+
+# Bundler
+.bundle/
+
+# Logs e Temporários
+log/*
+tmp/*
+!log/.keep
+!tmp/.keep
+
+# Pids (Processos travados)
+tmp/pids/*
+!tmp/pids/
+!tmp/pids/.keep
+
+# Uploads locais
+storage/*
+!storage/.keep
+tmp/storage/*
+!tmp/storage/
+!tmp/storage/.keep
+
+# Chaves de Segurança
+config/master.key
+config/credentials.yml.enc
+
+# Bancos de dados locais
+db/*.sqlite3
+db/*.sqlite3-journal
+
+# Ignorar pasta coverage se usar testes
+coverage/
